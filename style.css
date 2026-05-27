@@ -1,0 +1,513 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "General Sans";
+    box-sizing: border-box;
+    color: #fff;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+.crsr{
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    z-index: 999;
+    border-radius: 50%;
+    background-color: #fff;
+    mix-blend-mode: difference;
+    transition: all ease 0.2s;
+}
+
+#main{
+    width: 100%;
+    background-color: black;
+}
+
+
+#hero{
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    position: relative;
+}
+
+.bounding{
+    width: fit-content;
+    overflow: hidden;
+}
+
+.bounding .boundingelem{
+    transform: translateY(100%);
+}
+
+#navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    color: #fff;
+}
+
+#navbar a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    font-family: serif;
+}
+
+#navbar h4{
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+#heading{
+    margin-top: 50px;
+}
+
+#heading h1{
+    font-size: 9vw;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-family:serif;
+    margin-left: 100px;
+    line-height: .8;
+    opacity: .7;
+}
+
+#heading #secondh1{
+    margin-left: 270px;
+}
+.blocktext{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    width: fit-content;
+}
+
+.blocktext h5{
+   text-transform: uppercase;
+    font-size: 13px;
+    margin-top: 8px;
+   font-family:serif;
+}
+
+#smallheadings{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    margin-top: 120px;
+    margin-right: 40px;
+}
+
+#smallheadings h5{
+    text-transform: uppercase;
+    text-align: right;
+    font-family: serif;
+    font-size: 1.1vw;
+}
+
+
+#herofooter{
+    width: 100%;
+    position: absolute;
+    bottom: 2%;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#herofooter a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 18px; 
+}
+
+#herofooter i{
+    font-size: 20px;
+    padding: 0 10px;
+}
+
+.circle{
+    display: flex;
+    gap: 5px;
+}
+  
+ .circleset{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #888;
+}
+
+
+.circle i{
+    color: #000;
+}
+
+
+
+#secondpage{
+    width: 100%;
+    background-color: #000;
+    padding-top: 150px;
+    padding-right: 60px;
+    padding-left: 40px;
+
+}
+
+.elem{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:100%;
+    border-top: 1px solid #888;
+    padding: 3vw 2.5vw;
+}
+
+.last-elem{
+    border-bottom: 1px solid #888;
+}
+
+.elem h1{
+    text-transform: uppercase;
+    font-size: 7vw;
+    opacity: .7;
+}
+
+.elem img{
+    position: absolute;
+    height: 160%;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+     transform: translate(-50%, -50%);
+}
+
+.elemlast{
+    border-bottom: 1px solid #888;
+}
+
+#work{
+    background-color: #000;
+    padding: 20px 30px;
+    padding-top: 6vw;
+    padding-bottom: 10vw;
+    padding-left: 4vw;
+}
+
+#work a{
+    border: 1px solid #fff;
+    border-radius: 100px;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 25px;
+    text-decoration: none;
+
+}
+
+
+#slider {
+   border-top: 1px solid #fff; 
+   border-bottom: 1px solid #fff;
+   margin-bottom: 10vw;
+   margin-top: 5vw;
+   overflow: hidden;
+   white-space: nowrap;
+   display: flex;
+}
+
+.con{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 3vw 2vw;
+    flex-shrink: 0;
+    animation: move 30s linear infinite;
+}
+
+#slider .con img{
+    height: 70px;
+}
+
+
+
+@keyframes move {
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-100%);
+    }
+
+}
+
+
+#about{
+    padding: 10vw 5vw;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding-left: 35vw;
+}
+
+#about img{
+    height: 220px;
+    margin-bottom: 100px;
+}
+
+.abouttext{
+    width: 28rem;
+}
+
+.abouttext h5{
+    text-transform: uppercase;
+    opacity: .7;
+    margin-bottom: 10px;
+}
+
+.abouttext p{
+    line-height: 1.4;
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.abouttext a{
+    border: 1px solid #fff;
+    border-radius: 100px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 22px;
+    text-decoration: none;
+    transition: all ease 0.5s;
+}
+
+.abouttext a:hover{
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+}
+
+#subscribe{
+    background-color: #000;
+    padding: 20px 30px;
+    padding-bottom: 10vw;
+}
+
+#subscribe h5{
+    text-transform: uppercase;
+    opacity: .7;
+}
+
+#subscribe h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+#subscribe i{
+    font-size: 16px;
+    padding: 0 5px;
+}
+
+
+#footer{
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 30px;
+}
+
+.footerleft{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footerleft h3{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.footerright{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footerright a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+                                                                                            
+
+@media (max-width: 768px){
+
+    .crsr{
+        display: none;
+    }
+
+    #navbar{
+        padding: 20px;
+    }
+
+    #navbar a{
+        font-size: 15px;
+    }
+
+    #navbar h4{
+        font-size: 14px;
+    }
+
+    #heading{
+        margin-top: 120px;
+    }
+
+    #heading h1{
+        font-size: 15vw;
+        margin-left: 20px;
+        line-height: 1;
+    }
+
+    #heading #secondh1{
+        margin-left: 70px;
+    }
+
+    .blocktext h5{
+        font-size: 3vw;
+        margin-top: 10px;
+        margin-right: 10px;
+    }
+
+    #smallheadings{
+        margin-top: 80px;
+        margin-right: 20px;
+    }
+
+    #smallheadings h5{
+        font-size: 3vw;
+        margin-top: 8px;
+    }
+
+    #herofooter{
+        padding: 0 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        bottom: 5%;
+    }
+
+    #herofooter a{
+        font-size: 14px;
+    }
+
+    #secondpage{
+        padding-top: 80px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .elem{
+        padding: 8vw 0;
+    }
+
+    .elem h1{
+        font-size: 10vw;
+    }
+
+    .elem h6{
+        font-size: 3vw;
+    }
+
+    .elem img{
+        height: 100%;
+    }
+
+    #work{
+        padding: 15vw 20px;
+    }
+
+    #work a{
+        font-size: 14px;
+        padding: 7px 18px;
+    }
+
+    .con{
+        gap: 50px;
+    }
+
+    #slider .con img{
+        height: 40px;
+    }
+
+    #about{
+        flex-direction: column;
+        padding-left: 20px;
+        padding-right: 20px;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    #about img{
+        height: 180px;
+        margin-bottom: 0;
+    }
+
+    .abouttext{
+        width: 100%;
+    }
+
+    .abouttext p{
+        font-size: 15px;
+    }
+
+    #subscribe{
+        padding: 20px;
+        padding-bottom: 25vw;
+    }
+
+    #subscribe h3{
+        font-size: 12px;
+    }
+
+    #footer{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .footerleft{
+        gap: 15px;
+    }
+
+    .footerright{
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .footerright a{
+        font-size: 14px;
+    }
+
+}
